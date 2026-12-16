@@ -1,5 +1,7 @@
 targetScope = 'resourceGroup'
 
+param owner string = 'max'
+
 @allowed(['dev', 'prd'])
 param environmentName string
 
